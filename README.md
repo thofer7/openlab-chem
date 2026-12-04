@@ -1,5 +1,7 @@
 # OpenLab Chem
 
+**[Launch live demo / Abrir aplicación](https://thofer7.github.io/openlab-chem/)** · [Community guide / Guía](docs/COMMUNITY.md) · [Discussions](https://github.com/thofer7/openlab-chem/discussions) · [Feedback / Sugerencias](https://github.com/thofer7/openlab-chem/issues/new/choose)
+
 **An offline, bilingual, open-source laboratory toolkit for chemical engineering.**
 
 OpenLab Chem is an early-stage educational and research-support project for students and experimental researchers who need transparent calculations without programming or commercial analysis software.
