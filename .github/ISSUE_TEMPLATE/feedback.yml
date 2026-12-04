@@ -1,0 +1,57 @@
+name: Feedback / Sugerencias
+description: Share a real experience, bug or feature request for OpenLab Chem
+title: "[Feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing OpenLab Chem! / ¡Gracias por probar OpenLab Chem!
+        This is a public issue. Do not include personal information, unpublished research or confidential laboratory data.
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module / Módulo
+      options:
+        - Solutions / Soluciones
+        - Calibration / Calibración
+        - Adsorption / Adsorción
+        - Kinetics / Cinética
+        - Documentation / Documentación
+        - Other / Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type / Tipo de aporte
+      options:
+        - Bug / Error
+        - Feature request / Mejora
+        - Scientific validation / Validación científica
+        - Usability / Facilidad de uso
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you observe? / ¿Qué observaste?
+      description: Describe your real experience and, if relevant, steps to reproduce using synthetic or public data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result or suggestion / Resultado esperado o sugerencia
+      description: Include equations, units or references if applicable.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device (optional) / Navegador y dispositivo (opcional)
+      placeholder: e.g. Chrome on Android
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publicity / Publicación
+      options:
+        - label: I have not included private or confidential information, and understand this issue will be public.
+          required: true
